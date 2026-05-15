@@ -5,13 +5,17 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "3-qubit repetition code that encodes 1 logical qubit and corrects single bit-flip errors.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "education"
+    "foundational"
   ],
   "techniques": [
     "qec"
   ],
-  "difficulty": "beginner",
+  "difficulty": "intermediate",
   "computation_model": "gate",
   "algorithm_type": "circuit",
   "qubit_count": 3,
@@ -20,9 +24,10 @@
     "qec",
     "repetition-code"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1995
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
